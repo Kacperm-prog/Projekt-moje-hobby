@@ -1,0 +1,141 @@
+body{
+    width: 100%;
+    height: auto;
+    header{
+        height: 100px;
+        text-align:center;
+    }
+    .kontener{
+         min-height: 100vh;
+         display: flex;
+        flex-direction: column;
+       background-image:url(img/śnieg.png);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        text-align:center;
+        margin:0px;
+    }
+    nav{
+        height:50px;
+        padding: 5px;;
+    }
+    hr{
+        background-color: azure;
+        border:none;
+        border-width: auto;
+        height: 3px;
+    }
+    content{
+        height: 600px;
+
+    }
+    footer{
+        height: 50px;
+        border:solid azure 3px;
+        margin-top: 40px;
+        margin-bottom: 0px;
+
+    }
+   a{
+        text-decoration: none;
+        color:black;
+    }
+    a:hover{
+        text-decoration: underline solid purple 2px;
+        color:azure;
+    }
+    #opinia{
+        width:300px;
+        height: auto;
+    }
+    h2{
+        text-align: center;
+    }
+    .artykuły{
+         text-align:left;
+        border:solid azure 3px;
+        border-radius: 50px;
+        margin:10px;
+        padding: 5px;
+    }
+    .content {
+        font-size: BOLD;
+        font-family: Verdana,sans-serif;
+      max-height: 0;
+     overflow: hidden;
+    }
+    .artykuły:hover .content{
+        max-height: 900px;
+    }
+    .content img{
+        display:block;
+        margin: 3px;
+    }
+    .prawo{
+        float: right;
+    }
+    .lewo{
+        float:left;
+    }
+    .zdjęcia{
+        text-align: left;
+        gap: 15px;
+        padding: 20px;
+        margin:10px;
+        width: 60%;
+        float: left;
+}
+    .zdjęcia img {
+        width:200px;
+        height: 200px;
+        border-radius: 10px;    
+    }
+    .aside{
+        width:40%;
+        float: right;
+       }
+    .filmik{
+        max-width: fit-content;
+        display: flex;
+        flex-direction: column;
+        align-content: center;
+        border-radius: 10px;
+        float:right;
+        margin:10px;
+    }
+    @media(max-width:800px){
+        body{
+            width:100%;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            background-image: url(img/śnieg.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        content{
+            height: auto;
+            width:100%;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            align-content: center;
+            justify-content: baseline;
+        }
+
+        .zdjęcia{
+            margin: 5px;
+            padding: 3px;
+        }
+    }
+    .główne_zdjęcie{
+        height: 500px;
+        width: 550px;
+        margin:10px;
+        padding: 3px;
+    }
+
+    }
+    
